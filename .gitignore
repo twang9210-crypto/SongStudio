@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+*.ttc
+*.ttf
+*.otf
+*.woff*
+*.msi
+*.exe
+*.dll
+*.zip
+*.nupkg
