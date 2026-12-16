@@ -7,10 +7,10 @@ os.chdir(Path(__file__).resolve().parent)
 desktop='--desktop' in sys.argv
 if sys.platform=='win32' and not desktop:
     import ctypes
-    ctypes.windll.kernel32.SetConsoleTitleW('宋體組字室 1.6.1 · 使用期間請保留此視窗')
+    ctypes.windll.kernel32.SetConsoleTitleW('宋體組字室 1.6.2 · 使用期間請保留此視窗')
 
 def run():
-    if not desktop:print('宋體組字室 1.6.1　｜　啟動時會檢查本機宋體。')
+    if not desktop:print('宋體組字室 1.6.2　｜　啟動時會檢查本機宋體。')
     import engine
     if not (engine.FONTDIR/'simsun.ttc').exists():
         raise RuntimeError('此電腦找不到 simsun.ttc。請先檢查或修復 Windows 內建的宋體，完成後重新開啟。')

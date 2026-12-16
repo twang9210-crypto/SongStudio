@@ -2,7 +2,7 @@
 
 一款用於古文字隸定和論文寫作的 Windows 桌面工具。輸入組字式或圈取部件，調整位置和比例，再把字圖插入文章。輸出為圖片，不會新增 Unicode 字碼，也不會安裝或修改系統字型。
 
-**[下載 Windows x64 試用版 1.6.1](https://github.com/twang9210-crypto/SongStudio/releases/download/v1.6.1/SongStudio-1.6.1-x64.msi)** · [發行說明及 SHA-256](https://github.com/twang9210-crypto/SongStudio/releases/tag/v1.6.1) · [完整使用說明](使用說明.txt)
+**[下載 Windows x64 試用版 1.6.2](https://github.com/twang9210-crypto/SongStudio/releases/download/v1.6.2/SongStudio-1.6.2-x64.msi)** · [發行說明及 SHA-256](https://github.com/twang9210-crypto/SongStudio/releases/tag/v1.6.2) · [完整使用說明](使用說明.txt)
 
 本專案公開試用版原始碼，採非商業授權。安裝包不含微軟宋體，會讀取電腦上已安裝的字型。
 
